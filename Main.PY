@@ -1,7 +1,4 @@
 print("Bienvenido al programa, aquí podrás ver tus notas")
-nombre = int(input("Ingrese su nombre: "))
-nota1 = int(input("Introduzca la primera nota: "))
-nota2 = int(input("Introduzca la segunda nota: "))
-nota3 = int(input("Introduzca la tercera nota: "))
-nota4 = int(input("Introduzca la cuarta nota: "))
-nota5 = int(input("Introduzca la quinta nota: "))
+nombre = input("Ingrese su nombre: ")
+for a in range(1, 6):
+    nota = int(input("ingrese su nota: "))
